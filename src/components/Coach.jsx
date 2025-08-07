@@ -25,11 +25,11 @@ export default function MeetCoach() {
             Meet Your Coach
           </h2>
           <p className="text-lg text-gray-300 mb-6">
-            Our head coach, Mike Johnson, brings over 15 years of competitive
-            boxing experience. Mike has trained amateurs and professionals
-            alike, helping countless athletes achieve their goals in and out of
-            the ring. His philosophy focuses on discipline, technique, and
-            mental toughness.
+            Meet Shahin – A passionate boxer with a heart of gold. Beyond the
+            ring, he's known for his kindness, loyalty, and ability to uplift
+            everyone around him. Whether he's training hard or supporting his
+            friends, Shahin brings energy, warmth, and integrity to everything
+            he does.
           </p>
           <a
             href="#contact"

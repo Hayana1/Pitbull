@@ -4,7 +4,7 @@ import { CheckCircle } from "lucide-react";
 const pricingPlans = [
   {
     title: "Monthly Pass",
-    price: "$79",
+    price: "$100",
     features: [
       "Unlimited Classes",
       "Full Gym Access",
@@ -13,7 +13,7 @@ const pricingPlans = [
   },
   {
     title: "6-Month Membership",
-    price: "$399",
+    price: "$600",
     features: [
       "All Monthly Benefits",
       "1 Personal Training Session",
@@ -23,7 +23,7 @@ const pricingPlans = [
   },
   {
     title: "Annual Membership",
-    price: "$749",
+    price: "$1200",
     features: [
       "All 6-Month Benefits",
       "3 Personal Training Sessions",
