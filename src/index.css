@@ -4,4 +4,44 @@ body {
   font-family: "Inter", sans-serif;
   scroll-behavior: smooth;
   background-color: black;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.section-soft-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(239, 68, 68, 0.05), transparent 24%),
+    radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.03), transparent 18%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.015), transparent 20%, rgba(239, 68, 68, 0.02) 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3f3f;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #525252;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(239, 68, 68, 0.3);
+  color: white;
+}
+
+/* Focus outline override */
+*:focus-visible {
+  outline: 2px solid rgba(239, 68, 68, 0.6);
+  outline-offset: 2px;
 }
